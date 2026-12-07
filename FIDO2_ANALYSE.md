@@ -74,9 +74,8 @@ Anbieter sollten beide FIDO2-Anmeldemodelle unterstützen, mehrere Authentifikat
 ### 3. Reduzierte Betriebskosten
 
 #### Weniger Support-Anfragen
-- Studien zeigen, dass 20-50% der Helpdesk-Tickets mit Passwort-Resets zusammenhängen (Quelle: Gartner, Forrester)
-- FIDO2 kann die Zahl solcher Tickets reduzieren; Recovery-Support bleibt erforderlich
-- **Kosteneinsparung**: Durchschnittlich $50-$100 pro Passwort-Reset × Anzahl der Resets (variiert je nach Branche)
+
+Passwort-Resets, Kontowiederherstellung und zugehöriger Support verursachen in der Regel betriebliche Kosten beim Dienstanbieter; sie sind nicht mit Gebühren für Kunden gleichzusetzen. Passwortlose Anmeldungen können den Aufwand für Passwort-Resets reduzieren. Bei Passwort plus FIDO2-MFA bleiben Passwort-Resets weiterhin relevant. Beide Modelle benötigen sichere Wiederherstellungsverfahren. Konkrete Einsparungen hängen vom Dienst und seiner Implementierung ab.
 
 #### Keine Passwort-Speicherinfrastruktur
 - Keine komplexen Passwort-Hashing-Algorithmen erforderlich
@@ -186,10 +185,13 @@ Anbieter sollten beide FIDO2-Anmeldemodelle unterstützen, mehrere Authentifikat
 - **Realität**: Moderne IDaaS-Lösungen (Okta, Azure AD) unterstützen FIDO2 nativ
 - **Mitigation**: Schrittweise Integration beginnend mit privilegierten Konten
 
-#### Kosten für Hardware-Tokens
-- **Problem**: Hardware-Sicherheitsschlüssel kosten Geld ($20-$60 pro Schlüssel)
-- **Realität**: Die Kosten sind minimal verglichen mit Passwort-Reset-Kosten und Breach-Risiken
-- **Mitigation**: Fokus auf Platform Authenticators reduziert Hardware-Kosten
+#### Kosten für Hardware-Sicherheitsschlüssel und Entwicklung
+
+Einfache FIDO2-Sicherheitsschlüssel sind in der EU zu überschaubaren Preisen verfügbar. Beispielsweise listet [Yubico den Security Key NFC](https://www.yubico.com/me/product/security-key-series/security-key-nfc-by-yubico-black/) für 29 EUR (Preisbeispiel, Dezember 2026; Steuern und Versand können hinzukommen). Umfangreichere Modelle können mehr kosten.
+
+Auch außerhalb der EU können europäische Bezugsquellen eine Option sein, sofern Versand, Einfuhrabgaben und lokale Zollbestimmungen dies wirtschaftlich sinnvoll machen.
+
+Kostenlose virtuelle Authentifikatoren ermöglichen bereits die Entwicklung und zahlreiche Tests ohne physische Hardware. Für abschließende Hardwaretests sollten Projekte und Unternehmen entsprechende Testgeräte als Arbeitsmittel bereitstellen. Persönliche Sicherheitsschlüssel sind davon zu unterscheiden.
 
 ## Warum Entwickler, die FIDO2 ignorieren, ihre Karriere überdenken sollten
 
@@ -474,6 +476,7 @@ Die Zukunft der Authentifizierung ist bereits hier. Seien Sie Teil davon.
 - [MDN Web Docs: Web Authentication API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Authentication_API)
 
 ### Bibliotheken und Tools
+- [Ausführliche FIDO2-Bibliotheksübersicht mit Paketquellen](./BIBLIOTHEKEN.md)
 - [SimpleWebAuthn](https://simplewebauthn.dev/)
 - [webauthn.io](https://webauthn.io/) - Interaktive Demo
 - [webauthn.guide](https://webauthn.guide/) - Entwickler-Guide
