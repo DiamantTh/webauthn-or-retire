@@ -16,6 +16,11 @@ Bevorzugt wird die Kombination aus Benutzername/E-Mail, Passwort und FIDO2/WebAu
 
 Nicht Passwörter an sich, sondern **Passwörter als einziges Sicherheitsmerkmal** sind Gegenstand dieser Kritik.
 
+## Bibliotheken und Entwicklungswerkzeuge
+
+- [Bibliotheksübersicht (Deutsch)](./BIBLIOTHEKEN.md)
+- [Library directory (English)](./LIBRARIES.en.md)
+
 ## Ausführliche Analyse
 
 - [FIDO2_ANALYSE.md – Deutsch (Hauptfassung)](./FIDO2_ANALYSE.md)
