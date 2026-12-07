@@ -10,6 +10,12 @@ Anwender sollten Verantwortliche nicht ständig an etablierte Authentifizierungs
 
 **Security by design. Not security by feature request.**
 
+## Authentifizierungsmodelle
+
+Bevorzugt wird die Kombination aus Benutzername/E-Mail, Passwort und FIDO2/WebAuthn als zusätzlichem Faktor (insbesondere physische Sicherheitsschlüssel). Passwortlose Passkeys sind eine ausdrücklich erwünschte Alternative; TOTP bleibt eine offene MFA-Alternative.
+
+Nicht Passwörter an sich, sondern **Passwörter als einziges Sicherheitsmerkmal** sind Gegenstand dieser Kritik.
+
 ## Ausführliche Analyse
 
 - [FIDO2_ANALYSE.md – Deutsch (Hauptfassung)](./FIDO2_ANALYSE.md)
