@@ -16,6 +16,11 @@ The preferred approach combines username/email, password and FIDO2/WebAuthn as a
 
 The criticism targets **password-only authentication**, not passwords themselves.
 
+## Libraries and developer tools
+
+- [English library directory](./LIBRARIES.en.md)
+- [German library directory](./BIBLIOTHEKEN.md)
+
 ## Detailed analysis
 
 - [English analysis](./FIDO2_ANALYSIS.en.md)
