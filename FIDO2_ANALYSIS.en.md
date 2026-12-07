@@ -74,7 +74,17 @@ Distinguish device-bound credentials from synchronized passkeys. Local biometric
 
 Identity platforms may already provide WebAuthn, while legacy integrations need additional work. Start with privileged accounts and expand. Hardware costs can be reduced through platform authenticators and virtual test devices; physical keys remain useful for final interoperability tests.
 
-Basic FIDO2 keys are available at modest prices in the EU. For example, [Yubico lists its Security Key NFC](https://www.yubico.com/me/product/security-key-series/security-key-nfc-by-yubico-black/) at EUR 29 (December 2026 example; taxes and shipping may apply). European suppliers may also be an option outside the EU, depending on shipping, import duties and local customs rules. Projects and companies should provide physical test devices as work equipment; personal keys are a separate expense. Free virtual authenticators allow development and many tests before hardware is acquired.
+Basic FIDO2 keys are available at modest prices in the EU. For example, [Yubico lists its Security Key NFC](https://www.yubico.com/me/product/security-key-series/security-key-nfc-by-yubico-black/) at EUR 29 (December 2026 example; taxes and shipping may apply). 
+
+**Cross-vendor examples of FIDO2 test hardware:**
+
+- [Token2 PIN+ Dual Release 3.3](https://www.token2.com/shop/product/pin-dual-release3-fido2-1-key-with-openpgp-and-otp-and-dual-usb-ports): FIDO2.1 with USB-A and USB-C.
+- [Google Titan Security Key](https://store.google.com/de/product/titan_security_key?hl=de): current FIDO2 models with USB-A or USB-C and NFC.
+- [Yubico Security Key NFC / Security Key C NFC](https://www.yubico.com/me/store/compare/?products=security-key-nfc-by-yubico-black%2Csecurity-key-c-nfc-by-yubico-black): FIDO2/CTAP2 and U2F; the YubiKey 5 series is a more versatile alternative with additional protocols.
+
+The specific model matters: an older U2F-only key is not a full FIDO2/CTAP2 authenticator. Testing modern passkeys should include support for discoverable credentials and local user verification via PIN or biometrics. Testing multiple manufacturers and interfaces improves interoperability. These examples do not imply a requirement to buy a particular product.
+
+European suppliers may also be an option outside the EU, depending on shipping, import duties and local customs rules. Projects and companies should provide physical test devices as work equipment; personal keys are a separate expense. Free virtual authenticators allow development and many tests before hardware is acquired.
 
 ## Why developers who ignore FIDO2 should reconsider their approach
 
