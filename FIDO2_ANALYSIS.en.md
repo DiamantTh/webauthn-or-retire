@@ -14,6 +14,20 @@ FIDO2 combines the W3C Web Authentication API (WebAuthn) and the Client to Authe
 - PINs and biometric verification can be handled locally.
 - Credentials are bound to the relying party, making authentication phishing-resistant.
 
+## FIDO2 as MFA and passkeys as a passwordless alternative
+
+Support for FIDO2/WebAuthn must not be equated with mandatory password removal. This project criticizes **password-only authentication**, not passwords themselves.
+
+- **Preferred model:** Username or email address, password, and an additional FIDO2/WebAuthn factor, preferably a physical security key.
+- **Passwordless alternative:** Sign-in with a passkey or suitable FIDO2 authenticator using local user verification, such as a PIN or biometrics.
+- **Additional MFA alternative:** TOTP under RFC 6238, recognizing that TOTP is not phishing-resistant.
+
+The additional factor can be requested before, after, or within the same login flow as the password. All checks required by the selected authentication method must succeed before an authenticated session is issued.
+
+Physical FIDO2 security keys can also store passkeys. The distinction is therefore about the authentication flow and required factors, not just hardware. Passwordless authentication with local user verification can also combine multiple factors.
+
+Providers should support both FIDO2 sign-in models, allow multiple authenticators, and preserve vendor-independent choice without mandatory smartphones or cloud services. Recovery must not silently undermine the selected security level.
+
 ## Benefits
 
 ### 1. Stronger security
@@ -121,7 +135,7 @@ Major platform ecosystems already demonstrate that passkeys and hardware-backed 
 ### New projects
 
 1. Use maintained libraries (Node.js: SimpleWebAuthn; Python: py_webauthn; Java: webauthn4j; Go: go-webauthn; .NET: Fido2NetLib).
-2. Make passkeys a preferred sign-in method.
+2. Offer FIDO2 as an additional factor and passkeys as an optional passwordless sign-in method.
 3. Offer appropriate alternatives, including TOTP, without weakening stronger authentication through unsafe fallback.
 4. Provide robust account recovery and allow multiple authenticators.
 
