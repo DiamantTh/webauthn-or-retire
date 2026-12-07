@@ -42,7 +42,7 @@ Passkeys can make sign-in faster and reduce password fatigue. Users can authenti
 
 ### 3. Reduced operational costs
 
-Fewer password resets and password-related incidents can reduce support costs. Passwordless deployments can simplify password storage and policy management, although recovery support and maintenance remain necessary. Reduced account takeover risk can also protect users and organizational reputation.
+Password resets, account recovery and related support generally create operating costs for service providers, not customer recovery fees. Passwordless deployments may reduce password resets; password plus FIDO2 MFA still involves password support. Both models need secure recovery. Savings depend on the service and implementation.
 
 ### 4. Future readiness and standards
 
@@ -73,6 +73,8 @@ Distinguish device-bound credentials from synchronized passkeys. Local biometric
 ### 5. Organizational challenges
 
 Identity platforms may already provide WebAuthn, while legacy integrations need additional work. Start with privileged accounts and expand. Hardware costs can be reduced through platform authenticators and virtual test devices; physical keys remain useful for final interoperability tests.
+
+Basic FIDO2 keys are available at modest prices in the EU. For example, [Yubico lists its Security Key NFC](https://www.yubico.com/me/product/security-key-series/security-key-nfc-by-yubico-black/) at EUR 29 (December 2026 example; taxes and shipping may apply). European suppliers may also be an option outside the EU, depending on shipping, import duties and local customs rules. Projects and companies should provide physical test devices as work equipment; personal keys are a separate expense. Free virtual authenticators allow development and many tests before hardware is acquired.
 
 ## Why developers who ignore FIDO2 should reconsider their approach
 
@@ -168,6 +170,8 @@ Do not wait for customers to repeatedly request established security standards. 
 A practical call to action: study the specifications today, build a proof of concept, propose a concrete implementation schedule, and ship a carefully tested implementation.
 
 ## Resources
+
+- [Detailed FIDO2 library directory and package registries](./LIBRARIES.en.md)
 
 - [W3C WebAuthn specification](https://www.w3.org/TR/webauthn/)
 - [FIDO Alliance](https://fidoalliance.org/)
