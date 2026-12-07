@@ -189,6 +189,14 @@ Passwort-Resets, Kontowiederherstellung und zugehöriger Support verursachen in 
 
 Einfache FIDO2-Sicherheitsschlüssel sind in der EU zu überschaubaren Preisen verfügbar. Beispielsweise listet [Yubico den Security Key NFC](https://www.yubico.com/me/product/security-key-series/security-key-nfc-by-yubico-black/) für 29 EUR (Preisbeispiel, Dezember 2026; Steuern und Versand können hinzukommen). Umfangreichere Modelle können mehr kosten.
 
+**Herstellerübergreifende Beispiele für FIDO2-Testhardware:**
+
+- [Token2 PIN+ Dual Release 3.3](https://www.token2.com/shop/product/pin-dual-release3-fido2-1-key-with-openpgp-and-otp-and-dual-usb-ports): FIDO2.1 mit USB-A und USB-C.
+- [Google Titan-Sicherheitsschlüssel](https://store.google.com/de/product/titan_security_key?hl=de): aktuelle FIDO2-Modelle mit USB-A oder USB-C und NFC.
+- [Yubico Security Key NFC / Security Key C NFC](https://www.yubico.com/me/store/compare/?products=security-key-nfc-by-yubico-black%2Csecurity-key-c-nfc-by-yubico-black): FIDO2/CTAP2 und U2F; die YubiKey-5-Serie ist eine vielseitigere Alternative mit zusätzlichen Protokollen.
+
+Entscheidend ist das konkrete Modell: Ein älterer reiner U2F-Schlüssel ist kein vollwertiger FIDO2/CTAP2-Authentifikator. Für Tests moderner Passkeys sollten insbesondere discoverable Credentials und lokale Benutzerverifizierung per PIN oder Biometrie unterstützt werden. Mehrere Hersteller und Schnittstellen helfen bei Interoperabilitätstests. Die Beispiele sind keine Verpflichtung zum Kauf eines bestimmten Produkts.
+
 Auch außerhalb der EU können europäische Bezugsquellen eine Option sein, sofern Versand, Einfuhrabgaben und lokale Zollbestimmungen dies wirtschaftlich sinnvoll machen.
 
 Kostenlose virtuelle Authentifikatoren ermöglichen bereits die Entwicklung und zahlreiche Tests ohne physische Hardware. Für abschließende Hardwaretests sollten Projekte und Unternehmen entsprechende Testgeräte als Arbeitsmittel bereitstellen. Persönliche Sicherheitsschlüssel sind davon zu unterscheiden.
