@@ -1,17 +1,26 @@
 # webauthn-or-retire
 
-If you still think passwords are enough in 2025 - please retire. WebAuthn is here to stay.
+**Wer immer noch glaubt, Passwörter allein seien ausreichend, sollte seine berufliche Einstellung überdenken. WebAuthn ist gekommen, um zu bleiben.**
+
+**Deutsch (Hauptfassung)** | [English](./README.en.md)
+
+Moderne Authentifizierung ist keine optionale Zusatzfunktion, sondern eine grundlegende Verantwortung von Entwicklern, Maintainern, Dienstleistern, Produktverantwortlichen und Geschäftsführungen.
+
+Anwender sollten Verantwortliche nicht ständig an etablierte Authentifizierungsstandards erinnern müssen. Kontinuierliche Weiterbildung, Eigeninitiative und die Integration offener, phishing-resistenter Standards gehören zur professionellen Softwareentwicklung – unabhängig vom Lizenzmodell.
+
+**Security by design. Not security by feature request.**
 
 ## Ausführliche Analyse
 
-Für eine umfassende Untersuchung der Vor- und Nachteile von FIDO2/WebAuthn (auf Deutsch), siehe:
+- [FIDO2_ANALYSE.md – Deutsch (Hauptfassung)](./FIDO2_ANALYSE.md)
+- [FIDO2_ANALYSIS.en.md – English](./FIDO2_ANALYSIS.en.md)
 
-➡️ **[FIDO2_ANALYSE.md](./FIDO2_ANALYSE.md)**
+Die Analyse behandelt:
 
-Diese Analyse behandelt:
-- Was ist FIDO2/WebAuthn?
-- Ausführliche Pro-Argumente (Sicherheit, UX, Kosten, Zukunftssicherheit)
-- Contra-Argumente und deren Lösungen
-- Warum Entwickler moderne Authentifizierungsmethoden adoptieren müssen
-- Praktische Implementierungsempfehlungen
-- Ressourcen und weiterführende Links
+- Grundlagen, Vorteile und Herausforderungen von FIDO2/WebAuthn
+- Bibliotheken, virtuelle Authentifikatoren und Entwicklungswerkzeuge
+- Kontinuierliche Weiterbildung und Eigeninitiative
+- Verantwortung von Entwicklern, Maintainern und Geschäftsführungen
+- Priorisierung moderner MFA unabhängig von Nutzeranfragen
+- Kritische Betrachtung von Sicherheitsversprechen und Zertifizierungen
+- Praktische Implementierungsempfehlungen und weiterführende Ressourcen
