@@ -1,5 +1,11 @@
 # FIDO2/WebAuthn – Bibliotheken und Entwicklungswerkzeuge
 
+Copyright (c) 2025–2026 Thomas Winkelmann.
+
+Dieses Dokument darf unter den Bedingungen der GNU Free Documentation License, Version 1.3 oder einer späteren von der Free Software Foundation veröffentlichten Version, vervielfältigt, verbreitet und/oder bearbeitet werden; ohne unveränderliche Abschnitte, ohne vordere und ohne hintere Umschlagtexte. Der vollständige Lizenztext befindet sich in [LICENSE](./LICENSE).
+
+SPDX-License-Identifier: `GFDL-1.3-no-invariants-or-later`
+
 **Deutsch (Hauptfassung)** | [English](./LIBRARIES.en.md)
 
 Zurück zur [Analyse](./FIDO2_ANALYSE.md).
