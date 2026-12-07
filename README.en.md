@@ -1,0 +1,26 @@
+# webauthn-or-retire
+
+**If you still think passwords alone are enough — please retire. WebAuthn is here to stay.**
+
+[Deutsch (primary version)](./README.md) | **English**
+
+Modern authentication is not an optional feature. It is a fundamental responsibility of developers, maintainers, service providers, product managers and corporate decision-makers.
+
+Users should not have to repeatedly remind those responsible about established authentication standards. Continuous education, initiative and the adoption of open, phishing-resistant standards are essential to professional software development, regardless of licensing model.
+
+**Security by design. Not security by feature request.**
+
+## Detailed analysis
+
+- [English analysis](./FIDO2_ANALYSIS.en.md)
+- [German analysis (primary version)](./FIDO2_ANALYSE.md)
+
+The analysis covers:
+
+- FIDO2/WebAuthn fundamentals, benefits and challenges
+- Libraries, virtual authenticators and developer tools
+- Continuous education and initiative
+- Responsibility of developers, maintainers and management
+- Prioritizing modern MFA independently of feature requests
+- Critical evaluation of security claims and certifications
+- Practical implementation recommendations and further resources
