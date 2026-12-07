@@ -1,5 +1,11 @@
 # FIDO2 and WebAuthn: An analysis of benefits, limitations and responsibility
 
+Copyright (c) 2025–2026 Thomas Winkelmann.
+
+Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation; with no Invariant Sections, no Front-Cover Texts, and no Back-Cover Texts. A copy of the license is provided in [LICENSE](./LICENSE).
+
+SPDX-License-Identifier: `GFDL-1.3-no-invariants-or-later`
+
 [Deutsch (primary version)](./FIDO2_ANALYSE.md) | **English**
 
 ## Introduction
@@ -196,4 +202,3 @@ A practical call to action: study the specifications today, build a proof of con
 ---
 
 **Last updated:** December 2026  
-**License:** See repository license.
