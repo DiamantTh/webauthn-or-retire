@@ -19,6 +19,20 @@ FIDO2 ist ein offener Authentifizierungsstandard, der von der FIDO Alliance entw
 - **Lokale Authentifizierung**: Biometrische Daten oder PINs verlassen niemals das Gerät
 - **Phishing-Resistenz**: Kryptographische Bindung an die Ursprungs-Domain
 
+## FIDO2 als MFA und Passkeys als passwortlose Alternative
+
+Die Unterstützung von FIDO2/WebAuthn darf nicht mit einer zwingenden Abschaffung von Passwörtern gleichgesetzt werden. Dieses Projekt kritisiert die **ausschließliche Passwortauthentifizierung**, nicht die Verwendung von Passwörtern an sich.
+
+- **Bevorzugtes Modell:** Benutzername oder E-Mail-Adresse, Passwort und ein zusätzlicher FIDO2/WebAuthn-Faktor, vorzugsweise ein physischer Sicherheitsschlüssel.
+- **Passwortlose Alternative:** Anmeldung mittels Passkey oder geeignetem FIDO2-Authentifikator mit lokaler Benutzerverifizierung, etwa PIN oder Biometrie.
+- **Weitere MFA-Alternative:** TOTP nach RFC 6238, wobei TOTP nicht phishing-resistent ist.
+
+Der zusätzliche Faktor kann vor, nach oder im selben Anmeldevorgang wie das Passwort abgefragt werden. Entscheidend ist, dass sämtliche für das gewählte Verfahren erforderlichen Prüfungen erfolgreich abgeschlossen sind, bevor eine authentifizierte Sitzung ausgestellt wird.
+
+Auch physische FIDO2-Sicherheitsschlüssel können Passkeys speichern. Die Unterscheidung betrifft daher den Anmeldeablauf und die erforderlichen Faktoren, nicht allein die Hardware. Passwortlose Authentifizierung mit lokaler Benutzerverifizierung kann ebenfalls mehrere Faktoren kombinieren.
+
+Anbieter sollten beide FIDO2-Anmeldemodelle unterstützen, mehrere Authentifikatoren zulassen und eine freie, herstellerunabhängige Wahl ohne Smartphone- oder Cloud-Zwang ermöglichen. Die Wiederherstellung darf die gewählte Sicherheitsstufe nicht unbemerkt unterlaufen.
+
 ## Vorteile (Pro-Argumente) von FIDO2
 
 ### 1. Überlegene Sicherheit
@@ -361,7 +375,7 @@ Der provokante Titel "webauthn-or-retire" und die Aussage, dass Entwickler "in R
    - Go: `go-webauthn/webauthn`
    - .NET: `Fido2NetLib`
 
-2. Implementieren Sie Passkeys als primäre Authentifizierungsmethode
+2. Implementieren Sie FIDO2 als zusätzlichen Faktor sowie Passkeys als freiwillige passwortlose Alternative
 3. Fügen Sie einen Fallback für ältere Geräte hinzu (aber nicht als Standardoption)
 4. Implementieren Sie robuste Account-Recovery-Mechanismen
 
@@ -439,7 +453,7 @@ Dies ist keine Drohung, sondern eine Realität der Tech-Industrie. Technologien 
 - SQL-Injection-Schutz zur Standardpraxis machten
 - Cross-Site-Scripting ernst nahmen
 
-...müssen wir jetzt passwortlose Authentifizierung zur neuen Norm machen.
+...müssen wir jetzt phishing-resistente Authentifizierung zur neuen Norm machen – sowohl als zusätzlicher Faktor als auch als passwortlose Alternative.
 
 ### Der Call-to-Action
 
